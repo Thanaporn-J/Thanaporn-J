@@ -59,5 +59,4 @@ Phranakhon Rajabhat University
 
 **Email:** [Thanaporn.Jindamanee@gmail.com](mailto:Thanaporn.Jindamanee@gmail.com)
 
----
-*This profile distinguishes professional QA experience, learning projects, and end-user application experience.*
+
