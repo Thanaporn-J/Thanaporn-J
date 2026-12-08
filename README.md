@@ -15,12 +15,6 @@ Interested in **FinTech QA, API Testing, test automation, and AI-assisted testin
 - **Technical:** Basic SQL and HTML/CSS
 - **AI:** ChatGPT for QA learning, interview practice, and test scenario preparation
 
-## 💳 Financial Application Knowledge
-
-Hands-on experience **as a Bitkub user**, including registration, login, KYC, cryptocurrency trading, THB deposits and withdrawals, crypto transfers, balance checks, and transaction history.
-
-Interested in QA scenarios involving transaction accuracy, duplicate transactions, security, and error handling. *This is end-user experience, not professional testing experience at Bitkub.*
-
 ## 💼 Work Experience
 
 **Software Tester — LEXNETIX CO., LTD.** | Since August 2024
